@@ -1,197 +1,115 @@
-```html
 <!-- ========================================= -->
-<!--          SUCHI GOEL | PROFILE README       -->
+<!--     SUCHI GOEL | PROFILE README           -->
 <!-- ========================================= -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=5&color=0:14b8a6,50:d4af37,100:14b8a6"/>
+# SUCHI GOEL
+**Software Engineering & AI/ML · CSE Undergraduate (`2024–2028`)**
 
-# ✦ SUCHI GOEL ✦
+`Java` · `Python` · `C++` · `C` · `Spring Boot` · `React` · `MySQL`
 
-### Aspiring Software Engineer | CSE Student | Problem Solver
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2500&pause=800&color=14B8A6&center=true&vCenter=true&width=650&lines=Building+Ideas+Into+Reality;Java+%7C+Python+%7C+C%2B%2B+%7C+C;Exploring+Artificial+Intelligence;Learning+%7C+Building+%7C+Growing" />
-
-<br/>
-
-<a href="https://github.com/suchig9434">
-<img src="https://img.shields.io/badge/GitHub-Explore%20Repositories-181717?style=for-the-badge&logo=github"/>
-</a>
-<a href="https://www.linkedin.com/in/suchi-goel-06a9903b4">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
-<a href="mailto:goelsuchi32@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact%20Me-D4AF37?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=suchig9434&label=PROFILE%20VIEWS&color=14b8a6&style=for-the-badge"/>
+[GitHub](https://github.com/suchig9434) · [LinkedIn](https://www.linkedin.com/in/suchi-goel-06a9903b4) · [LeetCode](https://leetcode.com/u/suchig98/) · [GeeksforGeeks](https://www.geeksforgeeks.org/user/goelsua3d6/) · [Email](mailto:goelsuchi32@gmail.com)
 
 </div>
 
 ---
 
-## ✧ 01. About Me
+## Overview
 
-<img align="right" width="220" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+B.Tech Computer Science Engineering student at **Kanpur Institute of Technology** (**CGPA: 8.78/10**). Focused on backend systems, applied AI/ML workflows, and algorithmic problem solving.
 
-Hey there! I'm **Suchi Goel**, a Computer Science Engineering student passionate about technology, software development and problem solving.
-
-- 🎓 B.Tech CSE | 2024–2028
-- 🏫 Kanpur Institute of Technology
-- 📊 CGPA: 8.78/10
-- 💻 Interested in Software Engineering
-- 🤖 Exploring AI & Machine Learning
-- 🚀 Building practical projects
-- 🌱 Always learning something new
-
-<br clear="right"/>
+| Metric | Snapshot |
+| :--- | :--- |
+| **Degree** | B.Tech CSE (2024–2028) |
+| **Primary Stack** | Java, Spring Boot, React, MySQL, Python |
+| **Core Focus** | DSA, Full-Stack Engineering, AI Agents & ML |
+| **Recognition** | NCC Grade A · College Rank 1 (APJ Abdul Kalam GK) · CodeSprint Hackathon (3rd) |
 
 ---
 
-## ✧ 02. Tech Arsenal
+## Built From Scratch & Featured Projects
 
-<div align="center">
-
-### Programming Languages
-
-<img src="https://skillicons.dev/icons?i=java,python,cpp,c&theme=dark" />
-
-### Development
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react,spring,mysql&theme=dark" />
-
-### Tools & Technologies
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,idea&theme=dark" />
-
-</div>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Resume Analyzer</h3>
+      <sub><b>React · Spring Boot · MySQL · Gemini</b></sub>
+      <p>AI-assisted resume evaluation and role-matching system backed by structured relational persistence and API workflows.</p>
+      <pre><code>Resume ─▶ Parser &amp; Scoring ─▶ Role Match (MySQL)</code></pre>
+    </td>
+    <td width="50%" valign="top">
+      <h3>PrepWise</h3>
+      <sub><b>AI · Web</b></sub>
+      <p>Interactive interview preparation coach designed for structured technical practice and response feedback.</p>
+      <pre><code>Prompt ─▶ Mock Round ─▶ Rubric Feedback</code></pre>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>AI Travel Planner</h3>
+      <sub><b>Python · AI</b></sub>
+      <p>Agentic itinerary generator that sequences destinations, constraints, and day-by-day travel logistics.</p>
+      <pre><code>Constraints ─▶ Route Optimizer ─▶ Itinerary</code></pre>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Rainfall Prediction</h3>
+      <sub><b>Python · Random Forest</b></sub>
+      <p>Supervised ensemble model for meteorological rainfall forecasting with feature preprocessing and validation.</p>
+      <pre><code>Features ─▶ Random Forest ─▶ Precipitation Forecast</code></pre>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Agriculture Analysis</h3>
+      <sub><b>Python · Pandas · NumPy</b></sub>
+      <p>Exploratory and seasonal crop-data pipeline analyzing yield patterns and tabular indicators.</p>
+      <pre><code>Raw CSV ─▶ Pandas/NumPy ─▶ Seasonal Insights</code></pre>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Cookies &amp; Core Repos</h3>
+      <sub><b>GitHub · Experiments</b></sub>
+      <p>Ongoing repository work exploring systems fundamentals, backend patterns, and utility tooling.</p>
+      <pre><code><a href="https://github.com/suchig9434">github.com/suchig9434</a></code></pre>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## ✧ 03. Coding Profiles
+## Stack & Foundations
+
+- **Languages:** Java, Python, C++, C
+- **Web & Backend:** HTML, CSS, JavaScript, React, Spring Boot, MySQL
+- **Tooling:** Git, GitHub, VS Code, Postman, IntelliJ IDEA
+- **CS Fundamentals:** Data Structures & Algorithms, OOP, DBMS, Operating Systems, Computer Networks
+
+---
+
+## Competitive Programming & Activity
 
 <div align="center">
 
 <a href="https://leetcode.com/u/suchig98/">
-<img src="https://img.shields.io/badge/LeetCode-Visit%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
-
-<a href="https://www.geeksforgeeks.org/user/goelsua3d6/">
-<img src="https://img.shields.io/badge/GeeksforGeeks-Visit%20Profile-2F8D46?style=for-the-badge&logo=geeksforgeeks"/>
+  <img src="https://leetcard.jacoblin.cool/suchig98?theme=light&font=JetBrains%20Mono&ext=heatmap" width="88%" alt="LeetCode Stats"/>
 </a>
 
 <br/><br/>
 
-<img src="https://leetcard.jacoblin.cool/suchig98?theme=dark&font=JetBrains%20Mono&ext=heatmap" width="85%"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=suchig9434&show_icons=true&hide_border=true&bg_color=ffffff&title_color=111827&icon_color=374151&text_color=374151" alt="GitHub Stats"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=suchig9434&layout=compact&hide_border=true&bg_color=ffffff&title_color=111827&text_color=374151" alt="Top Languages"/>
 
 </div>
 
 ---
 
-## ✧ 04. GitHub Analytics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=suchig9434&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=suchig9434&layout=compact&theme=tokyonight&hide_border=true"/>
-
-<br/><br/>
-
-<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=suchig9434&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
-## ✧ 05. Featured Projects
-
-<div align="center">
-
-<a href="https://github.com/suchig9434">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=suchig9434&repo=Cookies&theme=tokyonight&hide_border=true"/>
-</a>
-
-</div>
-
-| Project | Description | Tech Stack |
-|:---|:---|:---|
-| **Resume Analyzer** | AI-powered resume analysis and job recommendations | React, Spring Boot, MySQL, Gemini |
-| **PrepWise** | Personal AI Interview Coach | AI, Web |
-| **AI Travel Planner** | Personalized travel planning agent | Python, AI |
-| **Rainfall Prediction** | Machine learning rainfall prediction | Python, Random Forest |
-| **Agriculture Analysis** | Seasonal agriculture data analysis | Python, Pandas, NumPy |
-
----
-
-## ✧ 06. Achievements & Recognition
+## Achievements & Credentials
 
 <details>
-<summary><b>🏆 View Achievements & Certifications</b></summary>
+<summary><b>View Honors, Hackathons, Internships &amp; Programs</b></summary>
 
-<br/>
-
-- 🥇 College Rank 1 – APJ Abdul Kalam GK Examination
-- 🏅 Excellence Award for Academic Performance
-- 🥈 Silver Medal – Running Competition
-- 🎖️ NCC Grade A
-- 🏆 3rd Position – CodeSprint Hackathon
-- 🚀 HackIndia AI Agent Hackathon
-- 🤖 GenAI Academy – Cohort 16
-- 🌐 India AI Impact Buildathon 2026
-- 💻 AI/ML Internship Certification – Coding Blocks
-- 📜 AI/ML Internship Certification – Nesternship
+- **Honors & Sports:** College Rank 1 (APJ Abdul Kalam GK Examination), Academic Excellence Award, Silver Medal (Running), NCC Grade A
+- **Hackathons & Programs:** 3rd Position (CodeSprint Hackathon), HackIndia AI Agent Hackathon, GenAI Academy (Cohort 16), India AI Impact Buildathon 2026
+- **Internships / Certifications:** AI/ML Internship (Coding Blocks), AI/ML Internship (Nesternship)
 
 </details>
-
----
-
-## ✧ 07. Currently Working On
-
-<div align="center">
-
-| Focus Area | Goal |
-|:---|:---|
-| Java | Strong Core Java & Collections |
-| DSA | Problem Solving & Algorithms |
-| Development | Building Real-World Projects |
-| AI/ML | Exploring Intelligent Applications |
-| CS Fundamentals | DBMS, OS, CN & OOPS |
-
-</div>
-
----
-
-## ✧ 08. Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=suchig9434&theme=tokyo-night&hide_border=true&area=true"/>
-
-### 🐍 Watch my contributions get eaten!
-
-<img src="https://raw.githubusercontent.com/suchig9434/suchig9434/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake"/>
-
-</div>
-
----
-
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:14b8a6,50:172554,100:d4af37&height=120&section=footer"/>
-
-### ✦ LEARN. BUILD. INNOVATE. REPEAT. ✦
-
-**Thanks for visiting my GitHub profile!**
-
-<a href="https://github.com/suchig9434">
-<img src="https://img.shields.io/badge/Let's%20Connect-14B8A6?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<sub>Made with curiosity and lots of ☕ by Suchi Goel</sub>
-
-</div>
-```
