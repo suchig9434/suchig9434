@@ -71,19 +71,95 @@
 
 <br/>
 
+
 <!-- Featured Projects -->
-<h2 align="center">Featured Projects</h2>
-<div align="center">
 
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| **Resume Analyzer** | AI-powered resume analysis and job recommendations | React · Spring Boot · MySQL · Gemini |
-| **PrepWise** | Personal AI interview coach | AI · Web |
-| **AI Travel Planner** | Personalized travel planning agent | Python · AI |
-| **Rainfall Prediction** | Machine learning rainfall forecasting | Python · Random Forest |
-| **Agriculture Analysis** | Seasonal agriculture data analysis | Python · Pandas · NumPy |
+<h2 align="center">🚀 Featured Projects</h2>
 
-</div>
+<!-- AI & Machine Learning -->
+<h3>🤖 AI & Machine Learning Projects</h3>
+
+<table>
+<tr>
+<th>Project</th>
+<th>Description</th>
+<th>Tech Stack</th>
+<th>Link</th>
+</tr>
+<tr>
+<td><b>AI Travel Planner Agent</b></td>
+<td>AI-powered travel planner that generates personalized travel itineraries based on destination, duration and user preferences.</td>
+<td>Python, AI/ML, Generative AI</td>
+<td><a href="https://github.com/suchig9434">View Project ↗</a></td>
+</tr>
+<tr>
+<td><b>Rainfall Prediction</b></td>
+<td>Machine learning project using Random Forest and GridSearchCV to predict rainfall.</td>
+<td>Python, Pandas, NumPy, Scikit-learn</td>
+<td><a href="https://github.com/suchig9434">View Project ↗</a></td>
+</tr>
+<tr>
+<td><b>PrepWise – AI Interview Coach</b></td>
+<td>Personal AI interview preparation platform designed to help users practice and improve interview skills.</td>
+<td>AI, Generative AI, Web Technologies</td>
+<td><a href="https://github.com/suchig9434">View Project ↗</a></td>
+</tr>
+</table>
+
+<!-- Data Analytics -->
+<h3>📊 Data Analytics Projects</h3>
+
+<table>
+<tr>
+<th>Project</th>
+<th>Description</th>
+<th>Tech Stack</th>
+<th>Link</th>
+</tr>
+<tr>
+<td><b>Seasonal Agriculture Performance Analysis</b></td>
+<td>Exploratory data analysis of agricultural datasets to identify seasonal trends and performance patterns.</td>
+<td>Python, Pandas, NumPy, Matplotlib, Seaborn</td>
+<td><a href="https://github.com/suchig9434">View Project ↗</a></td>
+</tr>
+</table>
+
+<!-- Frontend Development -->
+<h3>🎨 Frontend Development Projects</h3>
+
+<table>
+<tr>
+<th>Project</th>
+<th>Description</th>
+<th>Tech Stack</th>
+<th>Link</th>
+</tr>
+<tr>
+<td><b>Resume Analyzer</b></td>
+<td>AI-powered resume analysis platform with resume evaluation, skill extraction, feedback and job recommendations.</td>
+<td>React, HTML, CSS, JavaScript</td>
+<td><a href="https://github.com/suchig9434">View Project ↗</a></td>
+</tr>
+</table>
+
+<!-- Software Development -->
+<h3>💻 Software Development Projects</h3>
+
+<table>
+<tr>
+<th>Project</th>
+<th>Description</th>
+<th>Tech Stack</th>
+<th>Link</th>
+</tr>
+<tr>
+<td><b>Resume Analyzer</b></td>
+<td>Full-stack application with AI-based resume evaluation, authentication, email verification and job recommendations.</td>
+<td>React, Spring Boot, MySQL, Gemini AI, Brevo</td>
+<td><a href="https://github.com/suchig9434">View Project ↗</a></td>
+</tr>
+</table>
+
 
 <br/>
 
