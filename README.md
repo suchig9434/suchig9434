@@ -160,19 +160,6 @@
 </tr>
 </table>
 
-
-<br/>
-
-<!-- Achievements -->
-<h2 align="center">Achievements &amp; Certifications</h2>
-<p align="center">
-  College Rank 1 (APJ Abdul Kalam GK) · Academic Excellence Award · Silver Medal (Running) · NCC Grade A<br/>
-  3rd Position (CodeSprint Hackathon) · HackIndia AI Agent · GenAI Academy (Cohort 16) · India AI Impact Buildathon 2026<br/>
-  AI/ML Internships: Coding Blocks &amp; Nesternship
-</p>
-
-<br/>
-
 <!-- Stats -->
 <h2 align="center">GitHub Stats</h2>
 
