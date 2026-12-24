@@ -1,171 +1,139 @@
-<!-- ======================= PROFILE HEADER ======================= -->
+```html
+<!-- Customized for Suchi Goel -->
 
-<h1 align="center">
-  Hi
-  <img src="https://raw.githubusercontent.com/nixin72/nixin72/master/wave.gif"
-       alt="Waving hand"
-       height="45"
-       width="45" />,
-  I'm Suchi Goel
-</h1>
-
-<h3 align="center">
-  🎓 3rd Year Computer Science Engineering Student
-</h3>
-
-<h4 align="center">
-  💻 Software Developer &nbsp; | &nbsp; 🤖 AI/ML Enthusiast &nbsp; | &nbsp; 🧩 Problem Solver
-</h4>
-
-<p align="center">
-  <img
-    alt="Coding Animation"
-    width="800"
-    height="300"
-    src="https://user-images.githubusercontent.com/74038190/213910845-af37a709-8995-40d6-be59-724526e3c3d7.gif"
-  />
-</p>
-
-<br/>
-
-<p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1000&color=BB9AF7&center=true&vCenter=true&width=700&lines=Building+Real-World+Projects;Learning+Data+Structures+%26+Algorithms;Exploring+AI%2FML+%26+Generative+AI;Turning+Ideas+Into+Working+Products;Preparing+for+Software+Engineering+Roles"
-    alt="Typing SVG"
-  />
-</p>
-
----
-
-# 🧑‍💻 About Me
-
-- 🎓 **3rd Year B.Tech CSE Student**
-- 💻 Interested in **Software Development & Problem Solving**
-- ☕ Building strong fundamentals in **Java, C++ & Python**
-- 🌐 Developing **Full Stack Web Applications**
-- 🤖 Exploring **AI, Machine Learning & Generative AI**
-- 📊 Interested in **Data Analytics & Data-driven solutions**
-- 🧩 Practicing **Data Structures & Algorithms**
-- 🚀 Love building projects that solve **real-world problems**
-- 💼 Currently preparing for **internships & software engineering placements**
-
-> ✨ **Learn → Build → Debug → Improve → Repeat**
-
----
-
-# ⚒️ What I Work With
-
-<div align="center">
-
-### 💻 Languages
-
-![Java](https://img.shields.io/badge/Java-1a1b27?style=for-the-badge&logo=openjdk&logoColor=f7768e)
-![C++](https://img.shields.io/badge/C++-1a1b27?style=for-the-badge&logo=cplusplus&logoColor=7aa2f7)
-![Python](https://img.shields.io/badge/Python-1a1b27?style=for-the-badge&logo=python&logoColor=7dcfff)
-![C](https://img.shields.io/badge/C-1a1b27?style=for-the-badge&logo=c&logoColor=7aa2f7)
-![JavaScript](https://img.shields.io/badge/JavaScript-1a1b27?style=for-the-badge&logo=javascript&logoColor=e0af68)
-![TypeScript](https://img.shields.io/badge/TypeScript-1a1b27?style=for-the-badge&logo=typescript&logoColor=7aa2f7)
-![SQL](https://img.shields.io/badge/SQL-1a1b27?style=for-the-badge&logo=mysql&logoColor=7aa2f7)
-
-### 🌐 Web Development
-
-![HTML5](https://img.shields.io/badge/HTML5-1a1b27?style=for-the-badge&logo=html5&logoColor=f7768e)
-![CSS3](https://img.shields.io/badge/CSS3-1a1b27?style=for-the-badge&logo=css3&logoColor=7aa2f7)
-![JavaScript](https://img.shields.io/badge/JavaScript-1a1b27?style=for-the-badge&logo=javascript&logoColor=e0af68)
-![Node.js](https://img.shields.io/badge/Node.js-1a1b27?style=for-the-badge&logo=nodedotjs&logoColor=9ece6a)
-![Express.js](https://img.shields.io/badge/Express.js-1a1b27?style=for-the-badge&logo=express&logoColor=c0caf5)
-![REST API](https://img.shields.io/badge/REST%20API-1a1b27?style=for-the-badge&logo=fastapi&logoColor=7dcfff)
-
-### 🤖 AI / ML / Data
-
-![Python](https://img.shields.io/badge/Python-1a1b27?style=for-the-badge&logo=python&logoColor=7dcfff)
-![Pandas](https://img.shields.io/badge/Pandas-1a1b27?style=for-the-badge&logo=pandas&logoColor=7aa2f7)
-![NumPy](https://img.shields.io/badge/NumPy-1a1b27?style=for-the-badge&logo=numpy&logoColor=7dcfff)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-1a1b27?style=for-the-badge&logo=scikitlearn&logoColor=e0af68)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-1a1b27?style=for-the-badge&logo=tensorflow&logoColor=f7768e)
-
-### 🗄️ Database
-
-![MySQL](https://img.shields.io/badge/MySQL-1a1b27?style=for-the-badge&logo=mysql&logoColor=7aa2f7)
-![MongoDB](https://img.shields.io/badge/MongoDB-1a1b27?style=for-the-badge&logo=mongodb&logoColor=9ece6a)
-![Firebase](https://img.shields.io/badge/Firebase-1a1b27?style=for-the-badge&logo=firebase&logoColor=e0af68)
-
-### 🛠️ Tools
-
-![Git](https://img.shields.io/badge/Git-1a1b27?style=for-the-badge&logo=git&logoColor=f7768e)
-![GitHub](https://img.shields.io/badge/GitHub-1a1b27?style=for-the-badge&logo=github&logoColor=c0caf5)
-![Postman](https://img.shields.io/badge/Postman-1a1b27?style=for-the-badge&logo=postman&logoColor=ff9e64)
-![VS Code](https://img.shields.io/badge/VS%20Code-1a1b27?style=for-the-badge&logo=visualstudiocode&logoColor=7aa2f7)
-
-</div>
-
----
-
-**Tech:** `HTML` `CSS` `JavaScript` `Node.js` `Database`
-
-
----
-
-# 🧩 Problem Solving
-
-<p align="center">
-
-<a href="https://leetcode.com/suchig98_123434/">
-<img src="https://img.shields.io/badge/LeetCode-100%2B%20Problems-1a1b27?style=for-the-badge&logo=leetcode&logoColor=FFA116"/>
+<a href="https://github.com/suchig9434">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/suchig9434/suchig9434/output/hero-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/suchig9434/suchig9434/output/hero-light.svg">
+<img alt="Suchi Goel: Computer Science Engineering Student · Java · Python · Problem Solving" src="https://raw.githubusercontent.com/suchig9434/suchig9434/output/hero-dark.svg" width="100%">
+</picture>
 </a>
 
-<a href="https://www.hackerrank.com/">
-<img src="https://img.shields.io/badge/HackerRank-DSA%20%26%20Programming-1a1b27?style=for-the-badge&logo=hackerrank&logoColor=9ece6a"/>
+<p align="center">
+<a href="YOUR_PORTFOLIO_LINK">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/suchig9434/suchig9434/output/btn-portfolio-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/suchig9434/suchig9434/output/btn-portfolio-light.svg">
+<img alt="Portfolio" src="https://raw.githubusercontent.com/suchig9434/suchig9434/output/btn-portfolio-dark.svg" height="40">
+</picture>
+</a>
+
+<a href="https://www.linkedin.com/in/suchi-goel-06a9903b4/">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/suchig9434/suchig9434/output/btn-linkedin-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/suchig9434/suchig9434/output/btn-linkedin-light.svg">
+<img alt="LinkedIn" src="https://raw.githubusercontent.com/suchig9434/suchig9434/output/btn-linkedin-dark.svg" height="40">
+</picture>
+</a>
+
+<a href="mailto:goelsuchi32@gmail.com">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/suchig9434/suchig9434/output/btn-email-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/suchig9434/suchig9434/output/btn-email-light.svg">
+<img alt="Email" src="https://raw.githubusercontent.com/suchig9434/suchig9434/output/btn-email-dark.svg" height="40">
+</picture>
+</a>
+
+<a href="https://leetcode.com/u/suchig98/">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/suchig9434/suchig9434/output/btn-leetcode-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/suchig9434/suchig9434/output/btn-leetcode-light.svg">
+<img alt="LeetCode" src="https://raw.githubusercontent.com/suchig9434/suchig9434/output/btn-leetcode-dark.svg" height="40">
+</picture>
+</a>
+
+<a href="https://github.com/suchig9434">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/suchig9434/suchig9434/output/btn-github-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/suchig9434/suchig9434/output/btn-github-light.svg">
+<img alt="GitHub" src="https://raw.githubusercontent.com/suchig9434/suchig9434/output/btn-github-dark.svg" height="40">
+</picture>
+</a>
+</p>
+
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/suchig9434/suchig9434/output/scoreboard-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/suchig9434/suchig9434/output/scoreboard-light.svg">
+<img alt="Coding Profile Scoreboard" src="https://raw.githubusercontent.com/suchig9434/suchig9434/output/scoreboard-dark.svg" width="100%">
+</picture>
+
+### Built From Scratch
+
+<p align="center">
+
+<a href="https://github.com/suchig9434">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/suchig9434/suchig9434/output/card-resume-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/suchig9434/suchig9434/output/card-resume-light.svg">
+<img alt="Resume Analyzer: AI-powered resume analysis, skill extraction and feedback using Gemini AI, React, Spring Boot and MySQL." src="https://raw.githubusercontent.com/suchig9434/suchig9434/output/card-resume-dark.svg" width="49%">
+</picture>
+</a>
+
+<a href="https://github.com/suchig9434">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/suchig9434/suchig9434/output/card-prepwise-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/suchig9434/suchig9434/output/card-prepwise-light.svg">
+<img alt="PrepWise: Personal AI Interview Coach." src="https://raw.githubusercontent.com/suchig9434/suchig9434/output/card-prepwise-dark.svg" width="49%">
+</picture>
+</a>
+
+<a href="https://github.com/suchig9434">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/suchig9434/suchig9434/output/card-travel-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/suchig9434/suchig9434/output/card-travel-light.svg">
+<img alt="AI Travel Planner: Personalized travel planning based on destination, duration and preferences." src="https://raw.githubusercontent.com/suchig9434/suchig9434/output/card-travel-dark.svg" width="49%">
+</picture>
+</a>
+
+<a href="https://github.com/suchig9434">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/suchig9434/suchig9434/output/card-rainfall-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/suchig9434/suchig9434/output/card-rainfall-light.svg">
+<img alt="Rainfall Prediction: Machine learning project using Random Forest and GridSearchCV." src="https://raw.githubusercontent.com/suchig9434/suchig9434/output/card-rainfall-dark.svg" width="49%">
+</picture>
+</a>
+
+<a href="https://github.com/suchig9434">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/suchig9434/suchig9434/output/card-agriculture-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/suchig9434/suchig9434/output/card-agriculture-light.svg">
+<img alt="Seasonal Agriculture Performance Analysis: Data analysis using Python, Pandas, NumPy and visualization." src="https://raw.githubusercontent.com/suchig9434/suchig9434/output/card-agriculture-dark.svg" width="49%">
+</picture>
 </a>
 
 </p>
 
-> 🧠 **Problem solving is not about knowing every answer — it's about learning how to find one.**
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/suchig9434/suchig9434/output/city-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/suchig9434/suchig9434/output/city-light.svg">
+<img alt="The last year of contributions, drawn as a city" src="https://raw.githubusercontent.com/suchig9434/suchig9434/output/city-dark.svg" width="100%">
+</picture>
 
----
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/suchig9434/suchig9434/output/now-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/suchig9434/suchig9434/output/now-light.svg">
+<img alt="Latest pushes" src="https://raw.githubusercontent.com/suchig9434/suchig9434/output/now-dark.svg" width="100%">
+</picture>
 
-# 📊 GitHub Stats
-
-<p align="center">
-
-<img
-  src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=suchig9434&theme=tokyonight"
-  alt="GitHub Contribution Graph"
-  width="100%"
-/>
-
-</p>
-
-<br/>
-
-<p align="center">
-
-<img
-  src="https://github-readme-streak-stats-eight.vercel.app/?user=suchig9434&theme=tokyonight&hide_border=true"
-  alt="GitHub Streak"
-/>
-
-</p>
-
-<br/>
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/suchig9434/suchig9434/output/stack-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/suchig9434/suchig9434/output/stack-light.svg">
+<img alt="Tech stack: Java, Python, C++, C, JavaScript, React, Spring Boot, MySQL, Git and GitHub" src="https://raw.githubusercontent.com/suchig9434/suchig9434/output/stack-dark.svg" width="100%">
+</picture>
 
 <p align="center">
-
-<img
-  src="https://github-readme-stats.vercel.app/api?username=suchig9434&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"
-  height="180"
-/>
-
-<img
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=suchig9434&layout=compact&theme=tokyonight&hide_border=true"
-  height="180"
-/>
-
+<sub>
+B.Tech Computer Science and Engineering | Kanpur Institute of Technology | 2024–2028
+<br>
+AI/ML Intern · Data Analyst Intern · Problem Solver
+<br>
+Achievements: CodeSprint Hackathon 3rd Position · APJ Abdul Kalam GK College Rank 1 · NCC Grade A · HackerRank 2-Star
+</sub>
 </p>
 
----
-
-
-
+<p align="center">
+<sub>
+Every image here is an SVG generated from profile data, redrawn periodically by GitHub Actions.
+</sub>
 </p>
-
+```
