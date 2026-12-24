@@ -3,7 +3,7 @@
          height="45"
          width="45" />, I'm Suchi Goel</h1>
 
-<h3 align="center">B.Tech CSE Student (2024–2028) · CGPA 8.78/10 · Aspiring Software Engineer &amp; AI/ML Builder</h3>
+<h3 align="center">B.Tech CSE Student Aspiring Software Engineer &amp; AI/ML Builder</h3>
 <p align="center">
   <img
     alt="coding"
